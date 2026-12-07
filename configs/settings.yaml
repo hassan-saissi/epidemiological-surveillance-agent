@@ -1,0 +1,20 @@
+project:
+  name: epidemiological-surveillance-agent
+  version: 0.1.0
+
+agents:
+  collector:
+    enabled: true
+
+  anomaly_detector:
+    enabled: true
+
+  causal_correlator:
+    enabled: true
+
+  alert_writer:
+    enabled: true
+
+workflow:
+  framework: langgraph
+  human_review_required: true

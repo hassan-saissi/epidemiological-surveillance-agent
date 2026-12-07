@@ -1,0 +1,9 @@
+langgraph
+prophet
+pandas
+numpy
+scipy
+fastapi
+uvicorn[standard]
+python-dotenv
+pyyaml
