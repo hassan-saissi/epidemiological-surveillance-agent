@@ -1,3 +1,6 @@
+## Project Structure 
+
+```text
 epidemiological-surveillance-agent/
 │
 ├── README.md
@@ -89,9 +92,10 @@ epidemiological-surveillance-agent/
 └── .github/
     └── workflows/
         └── ci.yml
+```
 
-
-
+## CMD to Create Python package initialization files
+```
 $initFiles = @(
     "src/surveillance/__init__.py",
     "src/surveillance/agents/__init__.py",
@@ -110,4 +114,5 @@ $initFiles = @(
 foreach ($file in $initFiles) {
     New-Item -ItemType File -Force -Path $file | Out-Null
 }
+```
 
