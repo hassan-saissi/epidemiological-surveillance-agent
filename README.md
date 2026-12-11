@@ -35,7 +35,7 @@ Settings are in `configs/settings.yaml` (`data_source`):
 | Health topic | 35 (Measles) |
 | Dataset | 335 |
 | Population | All cases |
-| Primary measure | 493023 – Reported confirmed cases (monthly, 1999-01 → 2021-01) |
+| Measure Ids | 1264149 and 1264152 – Reported confirmed cases (monthly, 1999-01 → 2021-01) |
 | Geo level | 2 (country; the API also returns the EU/EEA total) |
 
 Raw files are expected in this layout (the one produced by `extractor.py` / `surveillance download`):
@@ -86,6 +86,9 @@ system correctly reports no unusual increase.
 | GET | `/alerts?run_id=&severity=&status=` | Alerts of a run (default: latest) |
 | PATCH | `/alerts/{id}` | Human review: `confirmed` / `dismissed` |
 | GET | `/observations?country_code=&measure_id=` | Stored observations |
+
+#### **the full URL** :
+  https://atlas.ecdc.europa.eu/public/AtlasService/rest/GetMeasureResultsForTimePeriodAndGeoLevel?measureIds=1264152&timeCodes=&startTimeCode=1999-01&endTimeCodeExcl=2026-11&geoLevel=2 
 
 ### LLM narrative (optional)
 

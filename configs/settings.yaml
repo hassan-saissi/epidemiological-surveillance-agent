@@ -67,7 +67,7 @@ agents:
   alert_writer:
     enabled: true
     use_llm: true           # true = narrative written by an LLM (needs ANTHROPIC_API_KEY)
-    llm_model: claude-sonnet-5-5
+    llm_model: gemini-3.5-flash-lite
     max_alerts: 20
 
 workflow:

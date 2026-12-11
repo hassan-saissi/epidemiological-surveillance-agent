@@ -81,20 +81,64 @@ def _template_summary(alert: dict) -> str:
 
 def _llm_summary(alert: dict, model: str) -> str | None:
     if not os.getenv("ANTHROPIC_API_KEY"):
+        logger.warning(
+            "ANTHROPIC_API_KEY is missing. Using template."
+        )
         return None
     try:
-        import anthropic
+        # import anthropic
+        from google import genai 
 
-        client = anthropic.Anthropic()
-        msg = client.messages.create(
-            model=model,
-            max_tokens=500,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": build_user_prompt(alert)}],
+        # client = anthropic.Anthropic()
+
+        logger.info("Generating narrative using %s", model)
+
+        client = genai.Client(
+            api_key=os.getenv("ANTHROPIC_API_KEY")
         )
-        return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
-    except Exception as e:  # never fail the run because of the LLM
-        logger.warning("LLM narrative failed, using template: %s", e)
+
+        # msg = client.messages.create(
+        #     model=model,
+        #     max_tokens=500,
+        #     system=SYSTEM_PROMPT,
+        #     messages=[{"role": "user", "content": build_user_prompt(alert)}],
+        # )
+
+        prompt = f"""
+        {SYSTEM_PROMPT}
+
+        {build_user_prompt(alert)}
+        """
+
+        # result = "".join(
+        #     b.text for b in msg.content
+        #     if getattr(b, "type", "") == "text"
+        # ).strip()
+
+        # if not result:
+        #     logger.warning("LLM returned an empty response.")
+        #     return None
+
+        # return result
+
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+        )
+
+        summary = (response.text or "").strip()
+
+        return summary if summary else None
+
+        # return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+    # except Exception as e:  # never fail the run because of the LLM
+    #     logger.warning("LLM narrative failed, using template: %s", e)
+    #     return None
+
+    except Exception as e:
+        logger.exception(
+            "LLM narrative failed. Using template."
+        )
         return None
 
 
