@@ -19,9 +19,11 @@ venv/
 .vscode/
 .idea/
 
-# Data
+# Data (data/sample is committed: tests and CI use it)
 data/raw/*
 data/processed/*
+data/*.db
+data/sample/*.json
 
 !data/raw/.gitkeep
 !data/processed/.gitkeep

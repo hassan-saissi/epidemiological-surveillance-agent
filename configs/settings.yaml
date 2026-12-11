@@ -1,6 +1,43 @@
 project:
   name: epidemiological-surveillance-agent
-  version: 0.1.0
+  version: 0.2.0
+
+# ---------------------------------------------------------------------------
+# Single data source: ECDC Surveillance Atlas of Infectious Diseases
+# Single disease: measles
+# ---------------------------------------------------------------------------
+data_source:
+  name: ECDC Atlas
+  base_url: https://atlas.ecdc.europa.eu/public/AtlasService/rest
+  # "local" reads the files already downloaded into data/raw
+  # "api"   downloads fresh data from the Atlas, saves it to data/raw, then reads it
+  mode: local
+  timeout_seconds: 180
+
+  disease: Measles
+  health_topic_id: 35
+  dataset_id: 335
+  population: All cases
+  geo_level: 2            # 2 = country level (the API also returns the EU/EEA total)
+  time_resolution: M      # M = monthly, Y = yearly (fallback if no monthly data)
+
+  # Measures to collect. The first one is the main series analysed by the agents.
+  measures:
+    - id: 1264152
+      label: Reported confirmed cases
+      primary: true
+    - id: 1264149
+      label: Reported cases (all classifications)
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  sample_dir: data/sample
+
+pipeline:
+  aggregate_geo_codes: [EU_EEA31, EU_EEA30, EU_EEA, EU27_2020, EU28, EU]
+  keep_aggregates: false          # aggregates are kept apart, never mixed with countries
+  max_missing_ratio_warning: 0.2  # data-quality warning above 20 % missing values
 
 agents:
   collector:
@@ -8,13 +45,35 @@ agents:
 
   anomaly_detector:
     enabled: true
+    method: prophet          # prophet | historical_limits
+    evaluation_periods: 12   # analyse the last N months of each country
+    min_history_periods: 24  # countries with less history are skipped
+    min_cases: 10            # ignore excesses below this number of cases
+    as_of: null              # "2019-06" = analyse as if June 2019 were the latest month
+    prophet:
+      interval_width: 0.95
+      yearly_seasonality: true
+      log_transform: true    # fit on log1p(cases), more stable for outbreaks
+    historical_limits:
+      years_back: 5          # same month (+/- 1) in the previous 5 years
+      z: 2.0                 # threshold = mean + z * sd
 
   causal_correlator:
     enabled: true
+    max_lag: 3               # months of lag tested between neighbouring countries
+    min_correlation: 0.5
+    persistence_window: 3    # months used to check whether the excess persists
 
   alert_writer:
     enabled: true
+    use_llm: true           # true = narrative written by an LLM (needs ANTHROPIC_API_KEY)
+    llm_model: claude-sonnet-5-5
+    max_alerts: 20
 
 workflow:
   framework: langgraph
   human_review_required: true
+
+database:
+  # Overridden by the DATABASE_URL environment variable (PostgreSQL in Docker)
+  url: sqlite:///data/surveillance.db

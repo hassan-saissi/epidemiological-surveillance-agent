@@ -1,4 +1,8 @@
 -r requirements.txt
 
 pytest
+httpx        # needed by fastapi.testclient
 ruff
+
+# optional: LLM-written alert narratives (agents.alert_writer.use_llm: true)
+anthropic

@@ -3,16 +3,30 @@ from typing import TypedDict
 
 class AnomalyRecord(TypedDict):
     disease: str
-    country: str
+    measure_id: int
     country_code: str
-    region: str
+    country: str
+    period: str               # e.g. "2019-03"
+    date: str
 
-    previous_date: str
-    current_date: str
+    observed: int             # reported cases
+    expected: float           # model prediction (or historical mean)
+    lower: float
+    upper: float              # alert threshold
+    excess_cases: float       # observed - expected
+    ratio_to_upper: float     # observed / upper
 
-    previous_cases: int
-    current_cases: int
+    method: str               # "prophet" | "historical_limits"
+    severity: str             # "low" | "medium" | "high"
+    history_periods: int      # number of past values used
+    anomaly_type: str         # "excess_cases"
 
-    variation_percent: float
-    threshold_percent: float
-    anomaly_type: str
+
+class BaselinePoint(TypedDict):
+    country_code: str
+    period: str
+    observed: int | None
+    expected: float
+    lower: float
+    upper: float
+    method: str

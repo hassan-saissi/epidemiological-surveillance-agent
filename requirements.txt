@@ -3,7 +3,12 @@ prophet
 pandas
 numpy
 scipy
+requests
+sqlalchemy
+psycopg[binary]
 fastapi
 uvicorn[standard]
+pydantic
+streamlit
 python-dotenv
 pyyaml

@@ -1,0 +1,17 @@
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  standard:
+    format: "%(asctime)s %(levelname)-7s %(name)s: %(message)s"
+    datefmt: "%H:%M:%S"
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: standard
+    stream: ext://sys.stdout
+
+root:
+  level: INFO          # overridden by LOG_LEVEL in .env
+  handlers: [console]

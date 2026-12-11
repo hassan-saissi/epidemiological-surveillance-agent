@@ -5,9 +5,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "epidemiological-surveillance-agent"
-version = "0.1.0"
-description = "Multi-agent system for epidemiological surveillance and early warning"
-requires-python = ">=3.11,<3.13"
+version = "0.2.0"
+description = "Multi-agent early-warning system for measles based on the ECDC Surveillance Atlas"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+
+[project.scripts]
+surveillance = "surveillance.main:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -18,3 +22,11 @@ where = ["src"]
 [tool.ruff]
 line-length = 88
 target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]   # long strings in messages are fine; the formatter handles code
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

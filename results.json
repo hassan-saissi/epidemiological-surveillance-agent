@@ -1,0 +1,784 @@
+{
+  "report": {
+    "run_id": "567ccf06-b799-4d77-99d1-319c1fea1665",
+    "generated_at": "2026-12-11T14:34:53+00:00",
+    "disease": "Measles",
+    "source": "ECDC Atlas",
+    "as_of": "2026-10",
+    "countries_analysed": 31,
+    "anomalies": 8,
+    "alerts": 3,
+    "alerts_by_severity": {
+      "low": 0,
+      "medium": 0,
+      "high": 3
+    },
+    "data_warnings": [],
+    "errors": [],
+    "human_review_required": true,
+    "headline": "3 measles alert(s) to review (3 high). Highest priority: Bulgaria, Sweden, Latvia."
+  },
+  "alerts": [
+    {
+      "alert_id": "acaa7c49-12bb-406e-bfb3-edf84f91ee18",
+      "run_id": "567ccf06-b799-4d77-99d1-319c1fea1665",
+      "created_at": "2026-12-11T14:34:53+00:00",
+      "status": "pending_human_review",
+      "disease": "Measles",
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "severity": "high",
+      "priority_score": 39.02,
+      "title": "Measles: excess cases in Bulgaria (2026-08)",
+      "periods": [
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "latest_period": "2026-08",
+      "evidence": [
+        {
+          "period": "2026-03",
+          "observed": 50,
+          "expected": 1.29,
+          "lower": 0.0,
+          "upper": 46.38,
+          "excess_cases": 48.71,
+          "severity": "low"
+        },
+        {
+          "period": "2026-04",
+          "observed": 138,
+          "expected": 1.46,
+          "lower": 0.0,
+          "upper": 51.31,
+          "excess_cases": 136.54,
+          "severity": "high"
+        },
+        {
+          "period": "2026-05",
+          "observed": 109,
+          "expected": 1.34,
+          "lower": 0.0,
+          "upper": 52.7,
+          "excess_cases": 107.66,
+          "severity": "high"
+        },
+        {
+          "period": "2026-06",
+          "observed": 93,
+          "expected": 1.18,
+          "lower": 0.0,
+          "upper": 44.67,
+          "excess_cases": 91.82,
+          "severity": "high"
+        },
+        {
+          "period": "2026-07",
+          "observed": 58,
+          "expected": 0.88,
+          "lower": 0.0,
+          "upper": 32.37,
+          "excess_cases": 57.12,
+          "severity": "medium"
+        },
+        {
+          "period": "2026-08",
+          "observed": 61,
+          "expected": 0.46,
+          "lower": 0.0,
+          "upper": 26.71,
+          "excess_cases": 60.54,
+          "severity": "high"
+        }
+      ],
+      "context": {
+        "country_code": "BG",
+        "period": "2026-08",
+        "concurrent_countries": [
+          "SE"
+        ],
+        "neighbour_signals": [],
+        "lagged_correlations": [],
+        "persistence_months": 6,
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "in_peak_season": false,
+        "year_over_year": {
+          "cases": 61,
+          "cases_previous_year": 0,
+          "change_percent": null
+        },
+        "eu_year_over_year": {
+          "cases": 150,
+          "cases_previous_year": 115,
+          "change_percent": 30.4
+        },
+        "other_measures": {
+          "1264149 - Reported cases (all classifications)": 62
+        },
+        "context_score": 2,
+        "interpretation": [
+          "Sustained signal: 6 consecutive months above the expected level.",
+          "Excess occurs outside the usual peak months (Mar, Apr, May)."
+        ]
+      },
+      "uncertainty": {
+        "method": "prophet",
+        "interval": "95% prediction interval",
+        "latest_expected": 0.46,
+        "latest_interval": [
+          0.0,
+          26.71
+        ],
+        "interval_width": 26.71,
+        "history_periods": 322,
+        "notes": [
+          "Very low expected level: a small absolute number of cases is enough to exceed the threshold."
+        ]
+      },
+      "data_quality": {
+        "periods": 334,
+        "first_period": "1999-01",
+        "last_period": "2026-10",
+        "missing_values": 0,
+        "missing_ratio": 0.0,
+        "notes": []
+      },
+      "recommended_actions": [
+        "Verify the figures with the national surveillance focal point (possible reporting artefacts or batch reporting).",
+        "Check recent ECDC Communicable Disease Threats Reports and national bulletins for a confirmed outbreak.",
+        "Review vaccination coverage (MCV1/MCV2) in the affected areas and age groups.",
+        "If confirmed, coordinate with neighbouring countries flagged in the context section."
+      ],
+      "source": {
+        "name": "ECDC Atlas",
+        "url": "https://atlas.ecdc.europa.eu/public/AtlasService/rest",
+        "measure_id": 1264152,
+        "dataset_id": 335,
+        "population": "All cases"
+      },
+      "summary": "Bulgaria reported 61 measles cases in 2026-08, against about 0 expected (alert threshold 27, prophet). 6 months were above the expected level between 2026-03 and 2026-08. Sustained signal: 6 consecutive months above the expected level. Excess occurs outside the usual peak months (Mar, Apr, May). Very low expected level: a small absolute number of cases is enough to exceed the threshold. This is an automated signal that requires human review before any action.",
+      "narrative_source": "template"
+    },
+    {
+      "alert_id": "098977a3-b8cf-4ee9-aac7-a6bd11eadf4e",
+      "run_id": "567ccf06-b799-4d77-99d1-319c1fea1665",
+      "created_at": "2026-12-11T14:34:53+00:00",
+      "status": "pending_human_review",
+      "disease": "Measles",
+      "country_code": "SE",
+      "country": "Sweden",
+      "severity": "high",
+      "priority_score": 30.38,
+      "title": "Measles: excess cases in Sweden (2026-08)",
+      "periods": [
+        "2026-08"
+      ],
+      "latest_period": "2026-08",
+      "evidence": [
+        {
+          "period": "2026-08",
+          "observed": 39,
+          "expected": 0.78,
+          "lower": 0.0,
+          "upper": 4.76,
+          "excess_cases": 38.22,
+          "severity": "high"
+        }
+      ],
+      "context": {
+        "country_code": "SE",
+        "period": "2026-08",
+        "concurrent_countries": [
+          "BG"
+        ],
+        "neighbour_signals": [],
+        "lagged_correlations": [],
+        "persistence_months": 1,
+        "peak_months": [
+          1,
+          2,
+          8
+        ],
+        "in_peak_season": true,
+        "year_over_year": {
+          "cases": 39,
+          "cases_previous_year": 0,
+          "change_percent": null
+        },
+        "eu_year_over_year": {
+          "cases": 150,
+          "cases_previous_year": 115,
+          "change_percent": 30.4
+        },
+        "other_measures": {
+          "1264149 - Reported cases (all classifications)": 41
+        },
+        "context_score": 0,
+        "interpretation": [
+          "First month above the expected level (could be an isolated peak or reporting artefact).",
+          "Aug is within this country's usual measles peak (Jan, Feb, Aug); the model already expects higher counts."
+        ]
+      },
+      "uncertainty": {
+        "method": "prophet",
+        "interval": "95% prediction interval",
+        "latest_expected": 0.78,
+        "latest_interval": [
+          0.0,
+          4.76
+        ],
+        "interval_width": 4.76,
+        "history_periods": 310,
+        "notes": [
+          "Very low expected level: a small absolute number of cases is enough to exceed the threshold."
+        ]
+      },
+      "data_quality": {
+        "periods": 334,
+        "first_period": "1999-01",
+        "last_period": "2026-10",
+        "missing_values": 12,
+        "missing_ratio": 0.036,
+        "notes": []
+      },
+      "recommended_actions": [
+        "Verify the figures with the national surveillance focal point (possible reporting artefacts or batch reporting).",
+        "Check recent ECDC Communicable Disease Threats Reports and national bulletins for a confirmed outbreak.",
+        "Review vaccination coverage (MCV1/MCV2) in the affected areas and age groups.",
+        "If confirmed, coordinate with neighbouring countries flagged in the context section."
+      ],
+      "source": {
+        "name": "ECDC Atlas",
+        "url": "https://atlas.ecdc.europa.eu/public/AtlasService/rest",
+        "measure_id": 1264152,
+        "dataset_id": 335,
+        "population": "All cases"
+      },
+      "summary": "Sweden reported 39 measles cases in 2026-08, against about 1 expected (alert threshold 5, prophet). First month above the expected level (could be an isolated peak or reporting artefact). Aug is within this country's usual measles peak (Jan, Feb, Aug); the model already expects higher counts. Very low expected level: a small absolute number of cases is enough to exceed the threshold. This is an automated signal that requires human review before any action.",
+      "narrative_source": "template"
+    },
+    {
+      "alert_id": "99c16357-d5b9-4490-9816-1c74ee309ae1",
+      "run_id": "567ccf06-b799-4d77-99d1-319c1fea1665",
+      "created_at": "2026-12-11T14:34:53+00:00",
+      "status": "pending_human_review",
+      "disease": "Measles",
+      "country_code": "LV",
+      "country": "Latvia",
+      "severity": "high",
+      "priority_score": 30.35,
+      "title": "Measles: excess cases in Latvia (2026-04)",
+      "periods": [
+        "2026-04"
+      ],
+      "latest_period": "2026-04",
+      "evidence": [
+        {
+          "period": "2026-04",
+          "observed": 35,
+          "expected": 0.2,
+          "lower": 0.0,
+          "upper": 1.35,
+          "excess_cases": 34.8,
+          "severity": "high"
+        }
+      ],
+      "context": {
+        "country_code": "LV",
+        "period": "2026-04",
+        "concurrent_countries": [
+          "BG"
+        ],
+        "neighbour_signals": [],
+        "lagged_correlations": [],
+        "persistence_months": 1,
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "in_peak_season": true,
+        "year_over_year": {
+          "cases": 35,
+          "cases_previous_year": 0,
+          "change_percent": null
+        },
+        "eu_year_over_year": {
+          "cases": 450,
+          "cases_previous_year": 1374,
+          "change_percent": -67.2
+        },
+        "other_measures": {
+          "1264149 - Reported cases (all classifications)": 38
+        },
+        "context_score": 0,
+        "interpretation": [
+          "First month above the expected level (could be an isolated peak or reporting artefact).",
+          "Apr is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts."
+        ]
+      },
+      "uncertainty": {
+        "method": "prophet",
+        "interval": "95% prediction interval",
+        "latest_expected": 0.2,
+        "latest_interval": [
+          0.0,
+          1.35
+        ],
+        "interval_width": 1.35,
+        "history_periods": 322,
+        "notes": [
+          "Very low expected level: a small absolute number of cases is enough to exceed the threshold."
+        ]
+      },
+      "data_quality": {
+        "periods": 334,
+        "first_period": "1999-01",
+        "last_period": "2026-10",
+        "missing_values": 0,
+        "missing_ratio": 0.0,
+        "notes": []
+      },
+      "recommended_actions": [
+        "Verify the figures with the national surveillance focal point (possible reporting artefacts or batch reporting).",
+        "Check recent ECDC Communicable Disease Threats Reports and national bulletins for a confirmed outbreak.",
+        "Review vaccination coverage (MCV1/MCV2) in the affected areas and age groups.",
+        "If confirmed, coordinate with neighbouring countries flagged in the context section."
+      ],
+      "source": {
+        "name": "ECDC Atlas",
+        "url": "https://atlas.ecdc.europa.eu/public/AtlasService/rest",
+        "measure_id": 1264152,
+        "dataset_id": 335,
+        "population": "All cases"
+      },
+      "summary": "Latvia reported 35 measles cases in 2026-04, against about 0 expected (alert threshold 1, prophet). First month above the expected level (could be an isolated peak or reporting artefact). Apr is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts. Very low expected level: a small absolute number of cases is enough to exceed the threshold. This is an automated signal that requires human review before any action.",
+      "narrative_source": "template"
+    }
+  ],
+  "anomalies": [
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-03",
+      "date": "2026-03-01",
+      "observed": 50,
+      "expected": 1.29,
+      "lower": 0.0,
+      "upper": 46.38,
+      "excess_cases": 48.71,
+      "ratio_to_upper": 1.08,
+      "method": "prophet",
+      "severity": "low",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-04",
+      "date": "2026-04-01",
+      "observed": 138,
+      "expected": 1.46,
+      "lower": 0.0,
+      "upper": 51.31,
+      "excess_cases": 136.54,
+      "ratio_to_upper": 2.69,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "LV",
+      "country": "Latvia",
+      "period": "2026-04",
+      "date": "2026-04-01",
+      "observed": 35,
+      "expected": 0.2,
+      "lower": 0.0,
+      "upper": 1.35,
+      "excess_cases": 34.8,
+      "ratio_to_upper": 25.89,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-05",
+      "date": "2026-05-01",
+      "observed": 109,
+      "expected": 1.34,
+      "lower": 0.0,
+      "upper": 52.7,
+      "excess_cases": 107.66,
+      "ratio_to_upper": 2.07,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-06",
+      "date": "2026-06-01",
+      "observed": 93,
+      "expected": 1.18,
+      "lower": 0.0,
+      "upper": 44.67,
+      "excess_cases": 91.82,
+      "ratio_to_upper": 2.08,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-07",
+      "date": "2026-07-01",
+      "observed": 58,
+      "expected": 0.88,
+      "lower": 0.0,
+      "upper": 32.37,
+      "excess_cases": 57.12,
+      "ratio_to_upper": 1.79,
+      "method": "prophet",
+      "severity": "medium",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "period": "2026-08",
+      "date": "2026-08-01",
+      "observed": 61,
+      "expected": 0.46,
+      "lower": 0.0,
+      "upper": 26.71,
+      "excess_cases": 60.54,
+      "ratio_to_upper": 2.28,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 322,
+      "anomaly_type": "excess_cases"
+    },
+    {
+      "disease": "Measles",
+      "measure_id": 1264152,
+      "country_code": "SE",
+      "country": "Sweden",
+      "period": "2026-08",
+      "date": "2026-08-01",
+      "observed": 39,
+      "expected": 0.78,
+      "lower": 0.0,
+      "upper": 4.76,
+      "excess_cases": 38.22,
+      "ratio_to_upper": 8.19,
+      "method": "prophet",
+      "severity": "high",
+      "history_periods": 310,
+      "anomaly_type": "excess_cases"
+    }
+  ],
+  "correlations": [
+    {
+      "country_code": "BG",
+      "period": "2026-03",
+      "concurrent_countries": [
+        "LV"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 1,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": true,
+      "year_over_year": {
+        "cases": 50,
+        "cases_previous_year": 1,
+        "change_percent": 4900.0
+      },
+      "eu_year_over_year": {
+        "cases": 183,
+        "cases_previous_year": 1775,
+        "change_percent": -89.7
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 52
+      },
+      "context_score": 0,
+      "interpretation": [
+        "First month above the expected level (could be an isolated peak or reporting artefact).",
+        "Mar is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts."
+      ]
+    },
+    {
+      "country_code": "BG",
+      "period": "2026-04",
+      "concurrent_countries": [
+        "LV"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 2,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": true,
+      "year_over_year": {
+        "cases": 138,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 450,
+        "cases_previous_year": 1374,
+        "change_percent": -67.2
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 163
+      },
+      "context_score": 0,
+      "interpretation": [
+        "Apr is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts."
+      ]
+    },
+    {
+      "country_code": "LV",
+      "period": "2026-04",
+      "concurrent_countries": [
+        "BG"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 1,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": true,
+      "year_over_year": {
+        "cases": 35,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 450,
+        "cases_previous_year": 1374,
+        "change_percent": -67.2
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 38
+      },
+      "context_score": 0,
+      "interpretation": [
+        "First month above the expected level (could be an isolated peak or reporting artefact).",
+        "Apr is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts."
+      ]
+    },
+    {
+      "country_code": "BG",
+      "period": "2026-05",
+      "concurrent_countries": [
+        "LV"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 3,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": true,
+      "year_over_year": {
+        "cases": 109,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 387,
+        "cases_previous_year": 979,
+        "change_percent": -60.5
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 122
+      },
+      "context_score": 1,
+      "interpretation": [
+        "Sustained signal: 3 consecutive months above the expected level.",
+        "May is within this country's usual measles peak (Mar, Apr, May); the model already expects higher counts."
+      ]
+    },
+    {
+      "country_code": "BG",
+      "period": "2026-06",
+      "concurrent_countries": [],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 4,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": false,
+      "year_over_year": {
+        "cases": 93,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 215,
+        "cases_previous_year": 568,
+        "change_percent": -62.1
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 102
+      },
+      "context_score": 2,
+      "interpretation": [
+        "Sustained signal: 4 consecutive months above the expected level.",
+        "Excess occurs outside the usual peak months (Mar, Apr, May)."
+      ]
+    },
+    {
+      "country_code": "BG",
+      "period": "2026-07",
+      "concurrent_countries": [
+        "SE"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 5,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": false,
+      "year_over_year": {
+        "cases": 58,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 117,
+        "cases_previous_year": 298,
+        "change_percent": -60.7
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 61
+      },
+      "context_score": 2,
+      "interpretation": [
+        "Sustained signal: 5 consecutive months above the expected level.",
+        "Excess occurs outside the usual peak months (Mar, Apr, May)."
+      ]
+    },
+    {
+      "country_code": "BG",
+      "period": "2026-08",
+      "concurrent_countries": [
+        "SE"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 6,
+      "peak_months": [
+        3,
+        4,
+        5
+      ],
+      "in_peak_season": false,
+      "year_over_year": {
+        "cases": 61,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 150,
+        "cases_previous_year": 115,
+        "change_percent": 30.4
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 62
+      },
+      "context_score": 2,
+      "interpretation": [
+        "Sustained signal: 6 consecutive months above the expected level.",
+        "Excess occurs outside the usual peak months (Mar, Apr, May)."
+      ]
+    },
+    {
+      "country_code": "SE",
+      "period": "2026-08",
+      "concurrent_countries": [
+        "BG"
+      ],
+      "neighbour_signals": [],
+      "lagged_correlations": [],
+      "persistence_months": 1,
+      "peak_months": [
+        1,
+        2,
+        8
+      ],
+      "in_peak_season": true,
+      "year_over_year": {
+        "cases": 39,
+        "cases_previous_year": 0,
+        "change_percent": null
+      },
+      "eu_year_over_year": {
+        "cases": 150,
+        "cases_previous_year": 115,
+        "change_percent": 30.4
+      },
+      "other_measures": {
+        "1264149 - Reported cases (all classifications)": 41
+      },
+      "context_score": 0,
+      "interpretation": [
+        "First month above the expected level (could be an isolated peak or reporting artefact).",
+        "Aug is within this country's usual measles peak (Jan, Feb, Aug); the model already expects higher counts."
+      ]
+    }
+  ]
+}
