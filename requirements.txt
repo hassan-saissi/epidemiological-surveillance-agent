@@ -12,3 +12,4 @@ pydantic
 streamlit
 python-dotenv
 pyyaml
+google-genai

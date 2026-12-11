@@ -35,14 +35,14 @@ Settings are in `configs/settings.yaml` (`data_source`):
 | Health topic | 35 (Measles) |
 | Dataset | 335 |
 | Population | All cases |
-| Measure Ids | 1264149 and 1264152 – Reported confirmed cases (monthly, 1999-01 → 2021-01) |
+| measure Ids | 1264152 and 1264149 – Reported confirmed cases (monthly, 1999-01 → 2021-01) |
 | Geo level | 2 (country; the API also returns the EU/EEA total) |
 
 Raw files are expected in this layout (the one produced by `extractor.py` / `surveillance download`):
 
 ```
-data/raw/measure_493023/measure_493023.json   (or .csv)
-data/raw/measure_493020/measure_493020.json
+data/raw/measure_493023/measure_1264149.json   (or .csv)
+data/raw/measure_493020/measure_1264152.json
 ...
 ```
 
@@ -72,6 +72,11 @@ surveillance api                         # FastAPI on http://127.0.0.1:8000/docs
 streamlit run frontend/app.py            # dashboard on http://localhost:8501
 ```
 
+Dashboard tabs: **Overview** (country × month heatmap with flagged months outlined, alert
+ranking by excess cases, EU/EEA trend), **Alerts** (narrative, observed-vs-expected chart with
+the 95 % normal band, evidence, context, confirm/dismiss) and **Country explorer** (any country,
+1–27 years).
+
 Example (`--as-of 2019-06`): *"9 measles alert(s) to review (8 high). Highest priority:
 Poland, Lithuania, Slovakia."* With the most recent data (2020–2021, COVID-19 period) the
 system correctly reports no unusual increase.
@@ -86,9 +91,6 @@ system correctly reports no unusual increase.
 | GET | `/alerts?run_id=&severity=&status=` | Alerts of a run (default: latest) |
 | PATCH | `/alerts/{id}` | Human review: `confirmed` / `dismissed` |
 | GET | `/observations?country_code=&measure_id=` | Stored observations |
-
-#### **the full URL** :
-  https://atlas.ecdc.europa.eu/public/AtlasService/rest/GetMeasureResultsForTimePeriodAndGeoLevel?measureIds=1264152&timeCodes=&startTimeCode=1999-01&endTimeCodeExcl=2026-11&geoLevel=2 
 
 ### LLM narrative (optional)
 
@@ -107,7 +109,7 @@ docker compose up --build      # PostgreSQL + API (:8000) + dashboard (:8501)
 ## Tests
 
 ```bash
-pytest -q          # 30 tests, no network: they use data/sample/measure_493023.json
+pytest -q          # 34 tests, no network: they use data/sample/measure_493023.json
 ruff check src tests frontend
 ```
 
@@ -133,7 +135,8 @@ src/surveillance/
   database/{connection,repositories}.py      SQLite by default, PostgreSQL via DATABASE_URL
   api/{routes,schemas}.py                    FastAPI
   utils/{logging,date_utils}.py
-frontend/app.py     Streamlit dashboard
+frontend/app.py     Streamlit dashboard (3 tabs: Overview, Alerts, Country explorer)
+frontend/charts.py  Altair charts (heatmap, alert ranking, EU/EEA trend, observed vs expected)
 tests/              unit/ + integration/
 ```
 
