@@ -1,0 +1,583 @@
+{
+    "ClientParentRequestId": null,
+    "ClientRequestId": null,
+    "ClientTime": 0,
+    "DatasetId": null,
+    "DatasetMnemonic": null,
+    "DistributionId": null,
+    "DistributionMnemonic": null,
+    "DistributionRepresentationId": null,
+    "DistributionRepresentationMnemonic": null,
+    "EndTime": null,
+    "GeoLevel": null,
+    "GeoLevelMnemonic": null,
+    "HealthTopicId": null,
+    "HealthTopicMnemonic": null,
+    "MeasureId": null,
+    "MeasureMnemonic": null,
+    "MethodName": null,
+    "Population": null,
+    "RequestId": "0d4923e0-2a56-4030-8f0b-9827d189fe3d",
+    "StartTime": null,
+    "TimeSeriesId": null,
+    "TimeSeriesMnemonic": null,
+    "TimeSeriesRepresentationId": null,
+    "TimeSeriesRepresentationMnemonic": null,
+    "TimeUnit": null,
+    "Version": 1,
+    "HealthTopics": [
+        {
+            "Code": "AIDS",
+            "Id": 2,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Acquired immunodeficiency syndrome"
+        },
+        {
+            "Code": "ANTH",
+            "Id": 5,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Anthrax"
+        },
+        {
+            "Code": "AMC",
+            "Id": 3,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Antimicrobial consumption"
+        },
+        {
+            "Code": "AMR",
+            "Id": 4,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Antimicrobial resistance"
+        },
+        {
+            "Code": "ARENA",
+            "Id": 6,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Arenavirus infection"
+        },
+        {
+            "Code": "BOTU",
+            "Id": 7,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Botulism"
+        },
+        {
+            "Code": "BRUC",
+            "Id": 8,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Brucellosis"
+        },
+        {
+            "Code": "CAMPISO",
+            "Id": 67,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Campylobacter isolate"
+        },
+        {
+            "Code": "CAMP",
+            "Id": 9,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Campylobacteriosis"
+        },
+        {
+            "Code": "CHIK",
+            "Id": 11,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Chikungunya virus disease"
+        },
+        {
+            "Code": "CHLAM",
+            "Id": 12,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Chlamydia infection"
+        },
+        {
+            "Code": "LGV",
+            "Id": 32,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Chlamydia infection, lymphogranuloma venereum"
+        },
+        {
+            "Code": "CHOL",
+            "Id": 13,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Cholera"
+        },
+        {
+            "Code": "VCJD",
+            "Id": 57,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Creutzfeldt-Jakob disease, variant"
+        },
+        {
+            "Code": "CCHF",
+            "Id": 10,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Crimean-Congo haemorrhagic fever"
+        },
+        {
+            "Code": "CRYP",
+            "Id": 15,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Cryptosporidiosis"
+        },
+        {
+            "Code": "DENGUE",
+            "Id": 16,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Dengue"
+        },
+        {
+            "Code": "DETERMINANT",
+            "Id": 73,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Determinants"
+        },
+        {
+            "Code": "DIPH",
+            "Id": 17,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Diphtheria"
+        },
+        {
+            "Code": "ECOLIISO",
+            "Id": 65,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "E. coli isolate"
+        },
+        {
+            "Code": "FILO",
+            "Id": 19,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Ebola and Marburg virus disease"
+        },
+        {
+            "Code": "ECHI",
+            "Id": 18,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Echinococcosis"
+        },
+        {
+            "Code": "GIAR",
+            "Id": 20,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Giardiasis"
+        },
+        {
+            "Code": "GONOAMR",
+            "Id": 68,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Gonococcal Antimicrobial Resistance Surveillance"
+        },
+        {
+            "Code": "GONO",
+            "Id": 21,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Gonorrhoea"
+        },
+        {
+            "Code": "HANTA",
+            "Id": 24,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Hantavirus infection"
+        },
+        {
+            "Code": "HAI",
+            "Id": 23,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Healthcare-associated infections"
+        },
+        {
+            "Code": "HAIICU",
+            "Id": 79,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Healthcare-associated infections in intensive care units"
+        },
+        {
+            "Code": "HAICDI",
+            "Id": 78,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Healthcare-associated infections: Clostridium difficile infections"
+        },
+        {
+            "Code": "HAISSI",
+            "Id": 77,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Healthcare-associated infections: surgical site infections"
+        },
+        {
+            "Code": "HEPA",
+            "Id": 25,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Hepatitis A"
+        },
+        {
+            "Code": "HEPB",
+            "Id": 26,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Hepatitis B"
+        },
+        {
+            "Code": "HEPC",
+            "Id": 27,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Hepatitis C"
+        },
+        {
+            "Code": "HIV",
+            "Id": 28,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "HIV infection"
+        },
+        {
+            "Code": "HIVAIDS",
+            "Id": 75,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "HIV infection and AIDS"
+        },
+        {
+            "Code": "INFL",
+            "Id": 29,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Influenza"
+        },
+        {
+            "Code": "HAEINF",
+            "Id": 22,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Invasive Haemophilus influenzae disease"
+        },
+        {
+            "Code": "MENI",
+            "Id": 36,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Invasive meningococcal disease"
+        },
+        {
+            "Code": "PNEU",
+            "Id": 40,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Invasive pneumococcal disease"
+        },
+        {
+            "Code": "LSTEMP",
+            "Id": 71,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Land surface temperature"
+        },
+        {
+            "Code": "LEGI",
+            "Id": 30,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Legionnaires' disease"
+        },
+        {
+            "Code": "LEPT",
+            "Id": 31,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Leptospirosis"
+        },
+        {
+            "Code": "LISTISO",
+            "Id": 64,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Listeria isolate"
+        },
+        {
+            "Code": "LIST",
+            "Id": 33,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Listeriosis"
+        },
+        {
+            "Code": "LYMENEURO",
+            "Id": 76,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Lyme Neuroborreliosis"
+        },
+        {
+            "Code": "MALA",
+            "Id": 34,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Malaria"
+        },
+        {
+            "Code": "MEAS",
+            "Id": 35,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Measles"
+        },
+        {
+            "Code": "MUMP",
+            "Id": 37,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Mumps"
+        },
+        {
+            "Code": "MYCOISO",
+            "Id": 66,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Mycobacterium isolate"
+        },
+        {
+            "Code": "VHFOTH",
+            "Id": 58,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Other Viral Haemorrhagic fevers"
+        },
+        {
+            "Code": "AH1N1",
+            "Id": 1,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Pandemic influenza, A(H1N1)"
+        },
+        {
+            "Code": "PERT",
+            "Id": 38,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Pertussis"
+        },
+        {
+            "Code": "PLAG",
+            "Id": 39,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Plague"
+        },
+        {
+            "Code": "POLI",
+            "Id": 41,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Poliomyelitis"
+        },
+        {
+            "Code": "QFEV",
+            "Id": 42,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Q fever"
+        },
+        {
+            "Code": "RABI",
+            "Id": 43,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Rabies"
+        },
+        {
+            "Code": "RSV",
+            "Id": 74,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Respiratory Syncytial Virus "
+        },
+        {
+            "Code": "RIFT",
+            "Id": 44,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Rift valley fever"
+        },
+        {
+            "Code": "RUBE",
+            "Id": 45,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Rubella"
+        },
+        {
+            "Code": "SALMISO",
+            "Id": 63,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Salmonella isolate"
+        },
+        {
+            "Code": "SALM",
+            "Id": 46,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Salmonellosis"
+        },
+        {
+            "Code": "SARS",
+            "Id": 47,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Severe acute respiratory syndrome"
+        },
+        {
+            "Code": "SHIG",
+            "Id": 48,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Shigellosis"
+        },
+        {
+            "Code": "SPOX",
+            "Id": 49,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Smallpox"
+        },
+        {
+            "Code": "STEC",
+            "Id": 59,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "STEC\/VTEC infection"
+        },
+        {
+            "Code": "SYPH",
+            "Id": 50,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Syphilis"
+        },
+        {
+            "Code": "CONSYPH",
+            "Id": 14,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Syphilis, congenital"
+        },
+        {
+            "Code": "TETA",
+            "Id": 51,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Tetanus"
+        },
+        {
+            "Code": "TBE",
+            "Id": 56,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Tick-borne encephalitis"
+        },
+        {
+            "Code": "TOXO",
+            "Id": 52,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Toxoplasmosis, congenital"
+        },
+        {
+            "Code": "TRIC",
+            "Id": 53,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Trichinellosis"
+        },
+        {
+            "Code": "TUBE",
+            "Id": 54,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Tuberculosis"
+        },
+        {
+            "Code": "TULA",
+            "Id": 55,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Tularaemia"
+        },
+        {
+            "Code": "TYPH",
+            "Id": 69,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Typhoid\/Paratyphoid Fever"
+        },
+        {
+            "Code": "VECTOR",
+            "Id": 72,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Vectors"
+        },
+        {
+            "Code": "WNF",
+            "Id": 60,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "West Nile virus infection"
+        },
+        {
+            "Code": "YELF",
+            "Id": 61,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Yellow fever"
+        },
+        {
+            "Code": "YERS",
+            "Id": 62,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Yersiniosis"
+        },
+        {
+            "Code": "ZIKA",
+            "Id": 70,
+            "Index": null,
+            "IsDefault": false,
+            "Label": "Zika virus infection"
+        }
+    ]
+}

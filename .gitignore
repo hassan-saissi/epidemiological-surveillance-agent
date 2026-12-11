@@ -23,7 +23,6 @@ venv/
 data/raw/*
 data/processed/*
 data/*.db
-data/sample/*.json
 
 !data/raw/.gitkeep
 !data/processed/.gitkeep

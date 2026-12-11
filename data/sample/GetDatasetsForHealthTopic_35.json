@@ -1,0 +1,804 @@
+{
+    "ClientParentRequestId": null,
+    "ClientRequestId": null,
+    "ClientTime": 0,
+    "DatasetId": null,
+    "DatasetMnemonic": null,
+    "DistributionId": null,
+    "DistributionMnemonic": null,
+    "DistributionRepresentationId": null,
+    "DistributionRepresentationMnemonic": null,
+    "EndTime": null,
+    "GeoLevel": null,
+    "GeoLevelMnemonic": null,
+    "HealthTopicId": null,
+    "HealthTopicMnemonic": null,
+    "MeasureId": null,
+    "MeasureMnemonic": null,
+    "MethodName": null,
+    "Population": null,
+    "RequestId": "1f09ce72-5f86-499a-85ac-c85011d114bf",
+    "StartTime": null,
+    "TimeSeriesId": null,
+    "TimeSeriesMnemonic": null,
+    "TimeSeriesRepresentationId": null,
+    "TimeSeriesRepresentationMnemonic": null,
+    "TimeUnit": null,
+    "Version": 1,
+    "Datasets": [
+        {
+            "Code": "2015-02.VPD_M",
+            "Id": 131,
+            "IsDefault": false,
+            "Label": "2015-02.VPD_M"
+        },
+        {
+            "Code": "2015-04.VPD_M",
+            "Id": 141,
+            "IsDefault": false,
+            "Label": "2015-04.VPD_M"
+        },
+        {
+            "Code": "2015-06.VPD_EMMO",
+            "Id": 152,
+            "IsDefault": false,
+            "Label": "2015-06.VPD_EMMO"
+        },
+        {
+            "Code": "2015-07.VPD_EMMO",
+            "Id": 162,
+            "IsDefault": false,
+            "Label": "2015-07.VPD_EMMO"
+        },
+        {
+            "Code": "2015-08.VPD_EMMO",
+            "Id": 180,
+            "IsDefault": false,
+            "Label": "2015-08.VPD_EMMO"
+        },
+        {
+            "Code": "2015-09.VPD_EMMO",
+            "Id": 195,
+            "IsDefault": false,
+            "Label": "2015-09.VPD_EMMO"
+        },
+        {
+            "Code": "2015-10.VPD_EMMO",
+            "Id": 215,
+            "IsDefault": false,
+            "Label": "2015-10.VPD_EMMO"
+        },
+        {
+            "Code": "2015-11.VPD_EMMO",
+            "Id": 233,
+            "IsDefault": false,
+            "Label": "2015-11.VPD_EMMO"
+        },
+        {
+            "Code": "2016-01.VPD_EMMO",
+            "Id": 255,
+            "IsDefault": false,
+            "Label": "2016-01.VPD_EMMO"
+        },
+        {
+            "Code": "2016-02.VPD_EMMO",
+            "Id": 260,
+            "IsDefault": false,
+            "Label": "2016-02.VPD_EMMO"
+        },
+        {
+            "Code": "2016-03.VPD_EMMO",
+            "Id": 265,
+            "IsDefault": false,
+            "Label": "2016-03.VPD_EMMO"
+        },
+        {
+            "Code": "2016-05.VPD_EMMO",
+            "Id": 279,
+            "IsDefault": false,
+            "Label": "2016-05.VPD_EMMO"
+        },
+        {
+            "Code": "2016-08.MEASRUBE.MONTHLY",
+            "Id": 334,
+            "IsDefault": false,
+            "Label": "2016-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2016-10.MEASRUBE.MONTHLY",
+            "Id": 383,
+            "IsDefault": false,
+            "Label": "2016-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2016-11.MEASRUBE.MONTHLY",
+            "Id": 404,
+            "IsDefault": false,
+            "Label": "2016-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-01.MEASRUBE.MONTHLY",
+            "Id": 439,
+            "IsDefault": false,
+            "Label": "2017-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-05.MEASRUBE.MONTHLY",
+            "Id": 497,
+            "IsDefault": false,
+            "Label": "2017-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-07.MEASRUBE.MONTHLY",
+            "Id": 528,
+            "IsDefault": false,
+            "Label": "2017-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-09.MEASRUBE.MONTHLY",
+            "Id": 567,
+            "IsDefault": false,
+            "Label": "2017-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-10.MEASRUBE.MONTHLY",
+            "Id": 583,
+            "IsDefault": false,
+            "Label": "2017-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-11.MEASRUBE.MONTHLY",
+            "Id": 603,
+            "IsDefault": false,
+            "Label": "2017-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2017-12.MEASRUBE.MONTHLY",
+            "Id": 616,
+            "IsDefault": false,
+            "Label": "2017-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-01.MEASRUBE.MONTHLY",
+            "Id": 637,
+            "IsDefault": false,
+            "Label": "2018-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-02.MEASRUBE.MONTHLY",
+            "Id": 649,
+            "IsDefault": false,
+            "Label": "2018-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-04.MEASRUBE.MONTHLY",
+            "Id": 675,
+            "IsDefault": false,
+            "Label": "2018-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-05.MEASRUBE.MONTHLY",
+            "Id": 691,
+            "IsDefault": false,
+            "Label": "2018-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-06.MEASRUBE.MONTHLY",
+            "Id": 706,
+            "IsDefault": false,
+            "Label": "2018-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-07.MEASRUBE.MONTHLY",
+            "Id": 718,
+            "IsDefault": false,
+            "Label": "2018-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-08.MEASRUBE.MONTHLY",
+            "Id": 736,
+            "IsDefault": false,
+            "Label": "2018-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-09.MEASRUBE.MONTHLY",
+            "Id": 758,
+            "IsDefault": false,
+            "Label": "2018-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-10.MEASRUBE.MONTHLY",
+            "Id": 793,
+            "IsDefault": false,
+            "Label": "2018-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-11.MEASRUBE.MONTHLY",
+            "Id": 807,
+            "IsDefault": false,
+            "Label": "2018-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2018-12.MEASRUBE.MONTHLY",
+            "Id": 824,
+            "IsDefault": false,
+            "Label": "2018-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-01.MEASRUBE.MONTHLY",
+            "Id": 847,
+            "IsDefault": false,
+            "Label": "2019-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-03.MEASRUBE.MONTHLY",
+            "Id": 880,
+            "IsDefault": false,
+            "Label": "2019-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-05.MEASRUBE.MONTHLY",
+            "Id": 909,
+            "IsDefault": false,
+            "Label": "2019-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-06.MEASRUBE.MONTHLY",
+            "Id": 917,
+            "IsDefault": false,
+            "Label": "2019-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-07.MEASRUBE.MONTHLY",
+            "Id": 931,
+            "IsDefault": false,
+            "Label": "2019-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-08.MEASRUBE.MONTHLY",
+            "Id": 960,
+            "IsDefault": false,
+            "Label": "2019-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-10.MEASRUBE.MONTHLY",
+            "Id": 1011,
+            "IsDefault": false,
+            "Label": "2019-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2019-12.MEASRUBE.MONTHLY",
+            "Id": 1042,
+            "IsDefault": false,
+            "Label": "2019-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-02.MEASRUBE.MONTHLY",
+            "Id": 1076,
+            "IsDefault": false,
+            "Label": "2020-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-03.MEASRUBE.MONTHLY",
+            "Id": 1089,
+            "IsDefault": false,
+            "Label": "2020-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-04.MEASRUBE.MONTHLY",
+            "Id": 1104,
+            "IsDefault": false,
+            "Label": "2020-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-06.MEASRUBE.MONTHLY",
+            "Id": 1134,
+            "IsDefault": false,
+            "Label": "2020-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-07.MEASRUBE.MONTHLY",
+            "Id": 1153,
+            "IsDefault": false,
+            "Label": "2020-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-08.MEASRUBE.MONTHLY",
+            "Id": 1172,
+            "IsDefault": false,
+            "Label": "2020-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-09.MEASRUBE.MONTHLY",
+            "Id": 1194,
+            "IsDefault": false,
+            "Label": "2020-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-10.MEASRUBE.MONTHLY",
+            "Id": 1214,
+            "IsDefault": false,
+            "Label": "2020-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-11.MEASRUBE.MONTHLY",
+            "Id": 1241,
+            "IsDefault": false,
+            "Label": "2020-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2020-12.MEASRUBE.MONTHLY",
+            "Id": 1268,
+            "IsDefault": false,
+            "Label": "2020-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-01.MEASRUBE.MONTHLY",
+            "Id": 1278, 
+            "IsDefault": false,
+            "Label": "2021-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-02.MEASRUBE.MONTHLY",
+            "Id": 1293,
+            "IsDefault": false,
+            "Label": "2021-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-03.MEASRUBE.MONTHLY",
+            "Id": 1306,
+            "IsDefault": false,
+            "Label": "2021-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-04.MEASRUBE.MONTHLY",
+            "Id": 1323,
+            "IsDefault": false,
+            "Label": "2021-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-05.MEASRUBE.MONTHLY",
+            "Id": 1334,
+            "IsDefault": false,
+            "Label": "2021-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-06.MEASRUBE.MONTHLY",
+            "Id": 1341,
+            "IsDefault": false,
+            "Label": "2021-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-09.MEASRUBE.MONTHLY",
+            "Id": 1427,
+            "IsDefault": false,
+            "Label": "2021-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2021-11.MEASRUBE.MONTHLY",
+            "Id": 1446,
+            "IsDefault": false,
+            "Label": "2021-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-01.MEASRUBE.MONTHLY",
+            "Id": 1488,
+            "IsDefault": false,
+            "Label": "2022-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-02.MEASRUBE.MONTHLY",
+            "Id": 1655,
+            "IsDefault": false,
+            "Label": "2022-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-03.MEASRUBE.MONTHLY",
+            "Id": 1509,
+            "IsDefault": false,
+            "Label": "2022-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-04.MEASRUBE.MONTHLY",
+            "Id": 1514,
+            "IsDefault": false,
+            "Label": "2022-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-05.MEASRUBE.MONTHLY",
+            "Id": 1531,
+            "IsDefault": false,
+            "Label": "2022-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-06.MEASRUBE.MONTHLY",
+            "Id": 1540,
+            "IsDefault": false,
+            "Label": "2022-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-07.MEASRUBE.MONTHLY",
+            "Id": 1546,
+            "IsDefault": false,
+            "Label": "2022-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-08.MEASRUBE.MONTHLY",
+            "Id": 1560,
+            "IsDefault": false,
+            "Label": "2022-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-11.MEASRUBE.MONTHLY",
+            "Id": 1612,
+            "IsDefault": false,
+            "Label": "2022-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2022-12.MEASRUBE.MONTHLY",
+            "Id": 1621,
+            "IsDefault": false,
+            "Label": "2022-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-01.MEASRUBE.MONTHLY",
+            "Id": 1635,
+            "IsDefault": false,
+            "Label": "2023-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-02.MEASRUBE.MONTHLY",
+            "Id": 1669,
+            "IsDefault": false,
+            "Label": "2023-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-03.MEASRUBE.MONTHLY",
+            "Id": 1681,
+            "IsDefault": false,
+            "Label": "2023-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-04.MEASRUBE.MONTHLY",
+            "Id": 1696,
+            "IsDefault": false,
+            "Label": "2023-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-05.MEASRUBE.MONTHLY",
+            "Id": 1703,
+            "IsDefault": false,
+            "Label": "2023-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-06.MEASRUBE.MONTHLY",
+            "Id": 1709,
+            "IsDefault": false,
+            "Label": "2023-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-07.MEASRUBE.MONTHLY",
+            "Id": 1725,
+            "IsDefault": false,
+            "Label": "2023-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-08.MEASRUBE.MONTHLY",
+            "Id": 1739,
+            "IsDefault": false,
+            "Label": "2023-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-09.MEASRUBE.MONTHLY",
+            "Id": 1769,
+            "IsDefault": false,
+            "Label": "2023-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-10.MEASRUBE.MONTHLY",
+            "Id": 1780,
+            "IsDefault": false,
+            "Label": "2023-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-11.MEASRUBE.MONTHLY",
+            "Id": 1803,
+            "IsDefault": false,
+            "Label": "2023-11.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2023-12.MEASRUBE.MONTHLY",
+            "Id": 1809,
+            "IsDefault": false,
+            "Label": "2023-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-01.MEASRUBE.MONTHLY",
+            "Id": 1818,
+            "IsDefault": false,
+            "Label": "2024-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-02.MEASRUBE.MONTHLY",
+            "Id": 1833,
+            "IsDefault": false,
+            "Label": "2024-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-03.MEASRUBE.MONTHLY",
+            "Id": 1837,
+            "IsDefault": false,
+            "Label": "2024-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-04.MEASRUBE.MONTHLY",
+            "Id": 1842,
+            "IsDefault": false,
+            "Label": "2024-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-05.MEASRUBE.MONTHLY",
+            "Id": 1847,
+            "IsDefault": false,
+            "Label": "2024-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-06.MEASRUBE.MONTHLY",
+            "Id": 1858,
+            "IsDefault": false,
+            "Label": "2024-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-07.MEASRUBE.MONTHLY",
+            "Id": 1866,
+            "IsDefault": false,
+            "Label": "2024-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-08.MEASRUBE.MONTHLY",
+            "Id": 1875,
+            "IsDefault": false,
+            "Label": "2024-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-09.MEASRUBE.MONTHLY",
+            "Id": 1893,
+            "IsDefault": false,
+            "Label": "2024-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2024-09.MEASRUBE.MONTHLY_V4",
+            "Id": 1894,
+            "IsDefault": false,
+            "Label": "2024-09.MEASRUBE.MONTHLY_V4"
+        },
+        {
+            "Code": "2024-09.MEASRUBE.MONTHLY_V5",
+            "Id": 1895,
+            "IsDefault": false,
+            "Label": "2024-09.MEASRUBE.MONTHLY_V5"
+        },
+        {
+            "Code": "2024-10.MEASRUBE.MONTHLY_V2",
+            "Id": 1897,
+            "IsDefault": false,
+            "Label": "2024-10.MEASRUBE.MONTHLY_V2"
+        },
+        {
+            "Code": "2024-11.MEASRUBE.MONTHLY_V1",
+            "Id": 1899,
+            "IsDefault": false,
+            "Label": "2024-11.MEASRUBE.MONTHLY_V1"
+        },
+        {
+            "Code": "2024-12.MEASRUBE.MONTHLY",
+            "Id": 1902,
+            "IsDefault": false,
+            "Label": "2024-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025.MEASRUBE.YEARLY.Y2",
+            "Id": 2082,
+            "IsDefault": false,
+            "Label": "2025.MEASRUBE.YEARLY.Y2"
+        },
+        {
+            "Code": "2025-01.MEASRUBE.MONTHLY_V2",
+            "Id": 1912,
+            "IsDefault": false,
+            "Label": "2025-01.MEASRUBE.MONTHLY_V2"
+        },
+        {
+            "Code": "2025-01.MEASRUBE.MONTHLY_V3",
+            "Id": 1913,
+            "IsDefault": false,
+            "Label": "2025-01.MEASRUBE.MONTHLY_V3"
+        },
+        {
+            "Code": "2025-01.MEASRUBE.MONTHLY_V4",
+            "Id": 1914,
+            "IsDefault": false,
+            "Label": "2025-01.MEASRUBE.MONTHLY_V4"
+        },
+        {
+            "Code": "2025-01.MEASRUBE.MONTHLY_V7",
+            "Id": 1921,
+            "IsDefault": false,
+            "Label": "2025-01.MEASRUBE.MONTHLY_V7"
+        },
+        {
+            "Code": "2025-01.MEASRUBE.MONTHLY_V8",
+            "Id": 1925,
+            "IsDefault": false,
+            "Label": "2025-01.MEASRUBE.MONTHLY_V8"
+        },
+        {
+            "Code": "2025-02.MEASRUBE.MONTHLY_V2",
+            "Id": 1926,
+            "IsDefault": false,
+            "Label": "2025-02.MEASRUBE.MONTHLY_V2"
+        },
+        {
+            "Code": "2025-02.MEASRUBE.MONTHLY_V3",
+            "Id": 1928,
+            "IsDefault": false,
+            "Label": "2025-02.MEASRUBE.MONTHLY_V3"
+        },
+        {
+            "Code": "2025-03.MEASRUBE.MONTHLY",
+            "Id": 1930,
+            "IsDefault": false,
+            "Label": "2025-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025-04.MEASRUBE.MONTHLY_v2",
+            "Id": 1932,
+            "IsDefault": false,
+            "Label": "2025-04.MEASRUBE.MONTHLY_v2"
+        },
+        {
+            "Code": "2025-04.MEASRUBE.MONTHLY_V3",
+            "Id": 1934,
+            "IsDefault": false,
+            "Label": "2025-04.MEASRUBE.MONTHLY_V3"
+        },
+        {
+            "Code": "2025-05.MEASRUBE.MONTHLY",
+            "Id": 1966,
+            "IsDefault": false,
+            "Label": "2025-05.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025-06.MEASRUBE.MONTHLY",
+            "Id": 1967,
+            "IsDefault": false,
+            "Label": "2025-06.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025-06.MEASRUBE.MONTHLY_V4",
+            "Id": 1968,
+            "IsDefault": false,
+            "Label": "2025-06.MEASRUBE.MONTHLY_V4"
+        },
+        {
+            "Code": "2025-07.MEASRUBE.MONTHLY",
+            "Id": 1971,
+            "IsDefault": false,
+            "Label": "2025-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025-08.MEASRUBE.MONTHLY_v2",
+            "Id": 1996,
+            "IsDefault": false,
+            "Label": "2025-08.MEASRUBE.MONTHLY_v2"
+        },
+        {
+            "Code": "2025-09.MEASRUBE.MONTHLY",
+            "Id": 2005,
+            "IsDefault": false,
+            "Label": "2025-09.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2025-10.MEASRUBE.MONTHLY_Test",
+            "Id": 2013,
+            "IsDefault": false,
+            "Label": "2025-10.MEASRUBE.MONTHLY_Test"
+        },
+        {
+            "Code": "2025-11.MEASRUBE.MONTHLY_v3",
+            "Id": 2022,
+            "IsDefault": false,
+            "Label": "2025-11.MEASRUBE.MONTHLY_v3"
+        },
+        {
+            "Code": "2025-12.MEASRUBE.MONTHLY",
+            "Id": 2023,
+            "IsDefault": false,
+            "Label": "2025-12.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-01.MEASRUBE.MONTHLY",
+            "Id": 2026,
+            "IsDefault": false,
+            "Label": "2026-01.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-01.MEASRUBE.MONTHLY_v3",
+            "Id": 2027,
+            "IsDefault": false,
+            "Label": "2026-01.MEASRUBE.MONTHLY_v3"
+        },
+        {
+            "Code": "2026-02.MEASRUBE.MONTHLY",
+            "Id": 2034,
+            "IsDefault": false,
+            "Label": "2026-02.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-03.MEASRUBE.MONTHLY",
+            "Id": 2043,
+            "IsDefault": false,
+            "Label": "2026-03.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-04.MEASRUBE.MONTHLY",
+            "Id": 2049,
+            "IsDefault": false,
+            "Label": "2026-04.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-05.MEASRUBE.MONTHLY_v3",
+            "Id": 2058,
+            "IsDefault": false,
+            "Label": "2026-05.MEASRUBE.MONTHLY_v3"
+        },
+        {
+            "Code": "2026-06.MEASRUBE.MONTHLY_V2",
+            "Id": 2064,
+            "IsDefault": false,
+            "Label": "2026-06.MEASRUBE.MONTHLY_V2"
+        },
+        {
+            "Code": "2026-07.MEASRUBE.MONTHLY",
+            "Id": 2067,
+            "IsDefault": false,
+            "Label": "2026-07.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-08.MEASRUBE.MONTHLY",
+            "Id": 2076,
+            "IsDefault": false,
+            "Label": "2026-08.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "2026-09.MEASRUBE.MONTHLY_V2",
+            "Id": 2084,
+            "IsDefault": false,
+            "Label": "2026-09.MEASRUBE.MONTHLY_V2"
+        },
+        {
+            "Code": "2026-10.MEASRUBE.MONTHLY",
+            "Id": 2097,
+            "IsDefault": false,
+            "Label": "2026-10.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "CURRENT.GENERAL",
+            "Id": 27,
+            "IsDefault": false,
+            "Label": "CURRENT.GENERAL"
+        },
+        {
+            "Code": "CURRENT.MEASRUBE.MONTHLY",
+            "Id": 335,
+            "IsDefault": false,
+            "Label": "CURRENT.MEASRUBE.MONTHLY"
+        },
+        {
+            "Code": "CURRENT.MEASRUBE.MONTHLY.NOMINATED",
+            "Id": 938,
+            "IsDefault": false,
+            "Label": "CURRENT.MEASRUBE.MONTHLY.NOMINATED"
+        }
+    ]
+}
