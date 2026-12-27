@@ -78,7 +78,7 @@ def country_month_heatmap(obs: pd.DataFrame, flagged: set[tuple[str, str]],
     base = alt.Chart(data).encode(
         x=alt.X("period:O", title="Month", sort=periods,
                 axis=alt.Axis(labelAngle=-90, labelOverlap="parity")),
-        y=alt.Y("country:N", title=None, sort=order),
+        y=alt.Y("country:N", title=None, sort=order, axis=alt.Axis(labelOverlap=False)),
     )
     heat = base.mark_rect().encode(
         color=alt.Color("cases:Q", title="Cases",
